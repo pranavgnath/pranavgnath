@@ -105,14 +105,6 @@ Vector India, Chennai | 6 Months
 
 ---
 
-## 📊 GitHub Statistics
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=pranavgnath&show_icons=true&theme=tokyonight&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=pranavgnath&layout=compact&theme=tokyonight&hide_border=true)
-
----
-
 ## 🌱 Currently Learning
 
 - 📘 Advanced Embedded C and C++
