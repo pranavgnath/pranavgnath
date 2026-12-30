@@ -1,26 +1,22 @@
 👋 Hi, I'm Pranav G Nath
 
-Embedded Systems Engineer | Firmware Developer | Electronics & Communication Engineer
+Embedded Systems Engineer | Firmware Developer
 
-Building intelligent embedded solutions through firmware development, electronics, robotics and hardware-software integration.
+Electronics & Communication Engineer passionate about Embedded Systems, Robotics and Firmware Development.
 
-""GitHub" (https://img.shields.io/badge/GitHub-pranavgnath-181717?style=for-the-badge&logo=github)" (https://github.com/pranavgnath)
-""LinkedIn" (https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)" (https://linkedin.com/in/pranavgnath)
+I enjoy developing real-world embedded applications by combining firmware programming, electronics and hardware-software integration.
 
 ---
 
-🚀 About Me
+👨‍💻 About Me
 
-I'm an Electronics & Communication Engineer interested in developing reliable, real-time embedded systems and intelligent hardware solutions.
-
-My journey spans from programming 8051 microcontrollers to working on robotics projects involving sensor integration and embedded control.
-
-- 💻 Embedded C, C++ and Python programming
-- ⚙️ ARM and 8051 microcontrollers
-- 🔌 UART, SPI, I²C and CAN communication
-- 🧠 RTOS concepts and embedded software development
-- 🔧 Hardware debugging and troubleshooting
-- 🚀 Exploring Embedded Linux and device-level development
+- 🎓 Electronics & Communication Engineering Graduate
+- 💻 Embedded C, C++ and Python Programming
+- ⚙️ ARM and 8051 Microcontrollers
+- 🔌 CAN, UART, SPI and I2C Communication
+- 🧠 RTOS and Real-Time Embedded Systems
+- 🔧 Hardware Debugging and Troubleshooting
+- 🐧 Exploring Embedded Linux and System-Level Development
 
 ---
 
@@ -28,85 +24,113 @@ My journey spans from programming 8051 microcontrollers to working on robotics p
 
 Programming Languages
 
-"C" (https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c)
-"C++" (https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus)
-"Python" (https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python)
+- C
+- C++
+- Python
 
-Microcontrollers & Platforms
+Microcontrollers
 
-"ARM" (https://img.shields.io/badge/ARM-0091BD?style=for-the-badge&logo=arm)
-"8051" (https://img.shields.io/badge/8051-Microcontroller-34495E?style=for-the-badge)
+- ARM Microcontrollers
+- 8051 Microcontrollers
 
 Embedded Technologies
 
-"RTOS" (https://img.shields.io/badge/RTOS-263238?style=for-the-badge)
-"Linux" (https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-"CAN" (https://img.shields.io/badge/CAN_Protocol-FF6F61?style=for-the-badge)
+- RTOS
+- Embedded Firmware Development
+- Embedded Linux (Basic Knowledge)
 
 Communication Protocols
 
-"UART" (https://img.shields.io/badge/UART-34495E?style=for-the-badge)
-"SPI" (https://img.shields.io/badge/SPI-34495E?style=for-the-badge)
-"I2C" (https://img.shields.io/badge/I2C-34495E?style=for-the-badge)
+- CAN
+- UART
+- SPI
+- I2C
+
+Development Tools
+
+- Visual Studio Code
+- Git
+- GitHub
+
+Hardware Skills
+
+- Circuit Debugging
+- Sensor Interfacing
+- Hardware Testing
+- Hardware-Software Integration
 
 ---
 
 🚀 Featured Projects
 
-1. RevivaTron – CPR Robot
+❤️ 1. RevivaTron – CPR Robot
 
-Domain: Robotics | Embedded Systems | Sensor Integration
+Domain: Robotics and Embedded Systems
 
-- Developed a CPR robot concept integrating embedded control and real-time sensor feedback.
-- Focused on hardware-software integration and system functionality.
+- CPR robot development involving real-time sensor feedback.
+- Embedded control and hardware-software integration.
+- Electronics and sensor-based system development.
 
-2. Smart Trolley Using RFID
+🛒 2. Smart Trolley Using RFID
 
-Domain: Embedded Systems | RFID | Automation
+Domain: Embedded Systems and Automation
 
-- Developed an RFID-based smart trolley concept.
-- Focused on automated identification and embedded hardware integration.
+- RFID-based smart trolley development.
+- Automated identification.
+- Embedded hardware integration.
 
-3. Body Control Module – CAN Protocol
+🚗 3. Body Control Module – CAN Protocol
 
-Domain: Automotive Embedded Systems | CAN Communication
+Domain: Automotive Embedded Systems
 
-- Explored automotive body control module functionality.
-- Focused on CAN-based communication and embedded system concepts.
-
-«Explore individual repositories for implementation details, circuit diagrams, source code and project demonstrations.»
+- Automotive body control module concepts.
+- CAN communication.
+- Embedded electronic control systems.
 
 ---
 
 🎓 Education & Certification
 
-Electronics & Communication Engineering
+Education
 
+Electronics & Communication Engineering
 Kerala Technological University
 
-Embedded Systems Course
+Certification
 
-Vector India, Chennai | 6 Months
+Embedded Systems Course
+Vector India, Chennai – 6 Months
 
 ---
 
 📊 GitHub Statistics
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=pranavgnath&show_icons=true&theme=tokyonight&hide_border=true" height="165"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=pranavgnath&layout=compact&theme=tokyonight&hide_border=true" height="165"/>
-</p><p align="center">
-  <img src="https://streak-stats.demolab.com?user=pranavgnath&theme=tokyonight&hide_border=true"/>
-</p>---
+"GitHub Stats" (https://github-readme-stats.vercel.app/api?username=pranavgnath&show_icons=true&theme=tokyonight)
 
-📫 Let's Connect
-
-- 📧 Email: pranavgnath143@gmail.com
-- 💼 LinkedIn: https://linkedin.com/in/pranavgnath
-- 🐙 GitHub: https://github.com/pranavgnath
+"Top Languages" (https://github-readme-stats.vercel.app/api/top-langs/?username=pranavgnath&layout=compact&theme=tokyonight)
 
 ---
 
-💡 Engineering Mindset
+🌱 Currently Learning
 
-"Turning ideas into working systems, one circuit and one line of code at a time."
+- Advanced Embedded C and C++
+- ARM Firmware Development
+- RTOS Applications
+- Embedded Linux Fundamentals
+- Device Drivers and Hardware Interfacing
+
+---
+
+📫 Connect With Me
+
+- Email: pranavgnath143@gmail.com
+- LinkedIn: https://linkedin.com/in/pranavgnath
+- GitHub: https://github.com/pranavgnath
+
+---
+
+⚡ My Engineering Philosophy
+
+«"Turning ideas into working systems, one circuit and one line of code at a time."»
+
+Always Learning | Always Building | Always Improving
