@@ -22,7 +22,7 @@
 - 🔧 Enjoy hardware debugging, testing, and troubleshooting.
 - 🐧 Currently exploring Embedded Linux and low-level system development.
 
----
+--- 
 
 ## 🛠️ Technical Skills
 
