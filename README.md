@@ -129,3 +129,4 @@ Vector India, Chennai | 6 Months
 > "Turning ideas into working systems, one circuit and one line of code at a time."
 
 ⭐ **Always Learning | Always Building | Always Improving**
+
